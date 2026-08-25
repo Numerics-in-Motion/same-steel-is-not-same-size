@@ -1,0 +1,27 @@
+{
+ "what_this_file_is": "The numbers this package must reproduce, taken from the ORIGINAL study output, not from this package.",
+ "source": "the main-line column study simulation_results.json: analytical_p_cr and failure_load",
+ "euler_N": {
+  "solid_circle": 279252.6803,
+  "hollow_tube": 2889986.9551,
+  "box": 3933220.1243,
+  "i_section": 420530.3106
+ },
+ "real_N": {
+  "solid_circle": 249233.0172,
+  "hollow_tube": 899508.4398,
+  "box": 943972.8298,
+  "i_section": 313820.7443
+ },
+ "failure_mode": {
+  "solid_circle": "yield",
+  "hollow_tube": "yield",
+  "box": "yield",
+  "i_section": "yield"
+ },
+ "inertia_ratio": 14.0848,
+ "tolerance": {
+  "relative": 1e-09,
+  "note": "the Euler load is a closed form and should agree exactly"
+ }
+}

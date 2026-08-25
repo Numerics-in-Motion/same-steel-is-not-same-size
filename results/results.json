@@ -1,0 +1,41 @@
+{
+ "area_m2": 0.004,
+ "length_m": 3.0,
+ "E_pa": 200000000000.0,
+ "outer_dim_m": {
+  "solid_circle": 0.07136496464611085,
+  "hollow_tube": 0.17,
+  "box": 0.17,
+  "i_section": 0.18
+ },
+ "inertia": {
+  "solid_circle": 1.2732395447351628e-06,
+  "hollow_tube": 1.3176760455264849e-05,
+  "box": 1.7933333333333343e-05,
+  "i_section": 1.9173882970629852e-06
+ },
+ "inertia_ratio": 14.084807063594246,
+ "euler_N": {
+  "solid_circle": 279252.68031909276,
+  "hollow_tube": 2889986.9551418256,
+  "box": 3933220.1242859834,
+  "i_section": 420530.3105620015
+ },
+ "real_N": {
+  "solid_circle": 249233.0172,
+  "hollow_tube": 899508.4398,
+  "box": 943972.8298,
+  "i_section": 313820.7443
+ },
+ "euler_spread": 14.084807063594246,
+ "real_spread": 3.78751114280536,
+ "reach_of_euler": {
+  "solid_circle": 0.8925000000544657,
+  "hollow_tube": 0.31125000000418923,
+  "box": 0.23999999999271943,
+  "i_section": 0.7462500001025049
+ },
+ "rankings_agree": true,
+ "verified": true,
+ "runtime_s": 0.008
+}
