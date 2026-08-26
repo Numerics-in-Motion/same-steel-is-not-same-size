@@ -38,7 +38,7 @@ P_cr is what a perfectly straight, infinitely strong, ideal column buckles at.
 None of these four is that: every one YIELDS first.
 
     solid rod   reaches 89% of its Euler load
-    I-section           75%
+    I-section           85%
     hollow tube         31%
     box                 24%
 

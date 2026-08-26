@@ -67,7 +67,7 @@ at. None of these four is that — every one **yields first**:
 | | actually carries | reaches this much of P_cr |
 |---|---|---|
 | solid rod | 249,233 N | **89 %** |
-| I-section | 313,821 N | 75 % |
+| I-section | 356,399 N | 85 % |
 | hollow tube | 899,508 N | 31 % |
 | box | 943,973 N | **24 %** |
 

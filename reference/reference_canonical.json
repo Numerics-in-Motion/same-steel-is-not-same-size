@@ -11,7 +11,7 @@
   "solid_circle": 249233.0172,
   "hollow_tube": 899508.4398,
   "box": 943972.8298,
-  "i_section": 313820.7443
+  "i_section": 356399.4382
  },
  "failure_mode": {
   "solid_circle": "yield",
@@ -23,5 +23,6 @@
  "tolerance": {
   "relative": 1e-09,
   "note": "the Euler load is a closed form and should agree exactly"
- }
+ },
+ "corrected": "2026-08-26: i_section 313820.7443 -> 356399.4382 N. The parent paired the I-section's weak-axis I_y with its strong-axis extreme fibre h/2, doubling the bending term in M c / I. The other three have I_x = I_y and are unchanged. The ranking and the 14.08x inertia ratio are unchanged."
 }

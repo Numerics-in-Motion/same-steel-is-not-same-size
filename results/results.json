@@ -25,7 +25,7 @@
   "solid_circle": 249233.0172,
   "hollow_tube": 899508.4398,
   "box": 943972.8298,
-  "i_section": 313820.7443
+  "i_section": 356399.4382
  },
  "euler_spread": 14.084807063594246,
  "real_spread": 3.78751114280536,
@@ -33,9 +33,9 @@
   "solid_circle": 0.8925000000544657,
   "hollow_tube": 0.31125000000418923,
   "box": 0.23999999999271943,
-  "i_section": 0.7462500001025049
+  "i_section": 0.8474999999969175
  },
  "rankings_agree": true,
  "verified": true,
- "runtime_s": 0.008
+ "runtime_s": 0.0
 }
